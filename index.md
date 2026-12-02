@@ -21,7 +21,7 @@ I study **development economics, political economy, labor economics, and applied
 ## Publications
 5. ["Property Rights, Fiscal Capacity, and Social Capacity: The Lasting Impact of the Taiping Rebellion"](https://doi.org/10.1007/s10887-025-09264-4) <br>
 with [Lixin Colin Xu](https://english.ckgsb.edu.cn/faculty/lixin-colin-xu/) and [Li Yang](https://sites.google.com/view/lyang/) <br>
-Forthcoming at _Journal of Economic Growth_ <br>
+_Journal of Economic Growth_, Vol. 3, December 2026 <br>
 <small>[ <a href="#/" onclick="visib('taiping')">Abstract</a> | [Draft](/assets/pdfs/taiping_draft.pdf) | [Slides](/assets/pdfs/taiping_slides.pdf) | [Data](/assets/zips/LXY_Taiping.zip) ]</small><br>
 <small>Media Coverage: [ [Quantitative History (in Chinese)](https://mp.weixin.qq.com/s/A706jjCKY77fv7Z9MveXuw) ]</small>
 
