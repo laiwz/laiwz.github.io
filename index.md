@@ -8,7 +8,7 @@ I'm an Assistant Professor in Economics at [Trinity College Dublin](https://www.
 
 I study **development economics, political economy, labor economics, and applied econometrics**. Much of my research focuses on how political and institutional factors shape citizens' preferences and how they influence development. 
 
-<!--<script src="https://laiwz.github.io/research-map/research-map.js"></script>-->
+<script src="https://laiwz.github.io/research-map/research-map.js"></script>
 
 <!--My work has been published in academic journals such as _Journal of Economic Growth_, _Journal of Law and Economics_, _Journal of Economic Behavior and Organization_, and _Journal of Population Economics_.-->
 
