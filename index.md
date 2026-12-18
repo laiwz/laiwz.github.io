@@ -103,8 +103,10 @@ _(Draft coming soon!)_ <br>
     Geopolitical tensions may reallocate economic opportunities across countries. We study the economic and political impacts of such shifts, drawing upon the Korean War (1950--1953), one of the most intense geopolitical conflicts in recent history. We show that US military procurement in Japan during the Korean War led to employment growth, labor relocation, and increases in labor productivity in Japan. Meanwhile, we present suggestive evidence that military procurement reduced support for parties opposed to Japan's rearmament and military alliance. Our findings suggest that geopolitical tensions may generate economic opportunities for some countries and influence domestic political discourse.
     <br><br/></div>
 
+<!--
 1. "Feudalism and Democracy: Evidence from Weimar Germany" <br>
 with [Kartikeya Batra](https://sites.google.com/view/kartikeyabatra), [Arseniy Braslavskiy](https://arseniy.braslavskiy.com/), and [Ethan Kaplan](https://econweb.umd.edu/~kaplan/)
+-->
 
 <!--
 1. ["Human Capital Development under Trade Conflict"](/assets/pdfs/major_draft.pdf) <br>
